@@ -1,0 +1,6 @@
+{
+  "name": "AJ Calculator",
+  "description": "A premium, glassmorphic calculator with history tracking and smooth tactile interactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
